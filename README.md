@@ -7,8 +7,7 @@ Tech one-liners
 ####
 
 ```bash
-# When `npm ci` fights you, force npm to re-evaluate the tree when `npm ci` is failing but
-you've tried:
+# When `npm ci` fights you, force npm to re-evaluate the tree when `npm ci` is failing but you've tried:
 #    - Deleting node_modules and package-lock.json
 #    - Re-running `npm install` and then `npm ci`
 $ npm install --package-lock-only
